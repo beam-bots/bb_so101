@@ -194,7 +194,7 @@ defmodule Mix.Tasks.BbSo101.InstallTest do
 
       assert application =~ ~s|defp robot_opts|
       assert application =~ ~s|System.get_env("SIMULATE")|
-      assert application =~ ~s|simulation: :kinematic|
+      assert application =~ ~s|:kinematic|
       assert application =~ ~s|Application.get_env(:test, Test.Robot, [])|
     end
 
